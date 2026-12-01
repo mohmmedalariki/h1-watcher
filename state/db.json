@@ -3726,6 +3726,15 @@
       "started_accepting_at": "2021-12-21T13:16:36.254Z",
       "first_seen": "2026-02-16T01:26:38.075Z"
     },
+    "55782": {
+      "handle": "corporatetools",
+      "name": "Corporate Tools",
+      "state": "public_mode",
+      "submission_state": "open",
+      "offers_bounties": true,
+      "started_accepting_at": "2021-12-30T16:01:37.659Z",
+      "first_seen": "2026-12-01T23:07:05.596Z"
+    },
     "55863": {
       "handle": "unitigroup",
       "name": "Uniti",
@@ -5788,5 +5797,5 @@
       "first_seen": "2026-11-09T20:03:56.851Z"
     }
   },
-  "last_run": "2026-12-01T04:38:15.747Z"
+  "last_run": "2026-12-01T23:07:05.596Z"
 }
